@@ -1,0 +1,7 @@
+# 设置所有文本文件使用LF换行符
+* text=auto eol=lf
+
+# 或者针对特定文件类型
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
